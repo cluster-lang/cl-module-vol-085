@@ -1,0 +1,10 @@
+// cl-go-chan-buffer-stage-1204: Test Suite
+import "../gcb_1204.zk"
+
+fn test_run():
+    res := chan_next_cursor_1204(3, 8)
+    if res != (4 + 4) % 8: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-chan-buffer-stage-1204!")

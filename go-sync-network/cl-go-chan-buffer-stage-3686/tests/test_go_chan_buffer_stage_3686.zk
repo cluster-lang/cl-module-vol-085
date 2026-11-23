@@ -1,0 +1,10 @@
+// cl-go-chan-buffer-stage-3686: Test Suite
+import "../gcb_3686.zk"
+
+fn test_run():
+    res := chan_next_cursor_3686(3, 8)
+    if res != (4 + 6) % 8: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-chan-buffer-stage-3686!")

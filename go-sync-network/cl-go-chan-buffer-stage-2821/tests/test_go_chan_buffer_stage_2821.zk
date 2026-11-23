@@ -1,0 +1,10 @@
+// cl-go-chan-buffer-stage-2821: Test Suite
+import "../gcb_2821.zk"
+
+fn test_run():
+    res := chan_next_cursor_2821(3, 8)
+    if res != (4 + 5) % 8: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-chan-buffer-stage-2821!")

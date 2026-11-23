@@ -1,0 +1,10 @@
+// cl-go-chan-buffer-stage-2439: Test Suite
+import "../gcb_2439.zk"
+
+fn test_run():
+    res := chan_next_cursor_2439(3, 8)
+    if res != (4 + 7) % 8: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-chan-buffer-stage-2439!")

@@ -1,0 +1,10 @@
+// cl-go-chan-buffer-stage-4509: Test Suite
+import "../gcb_4509.zk"
+
+fn test_run():
+    res := chan_next_cursor_4509(3, 8)
+    if res != (4 + 5) % 8: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-chan-buffer-stage-4509!")

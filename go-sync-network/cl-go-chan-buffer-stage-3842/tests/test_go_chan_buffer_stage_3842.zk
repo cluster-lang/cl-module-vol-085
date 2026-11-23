@@ -1,0 +1,10 @@
+// cl-go-chan-buffer-stage-3842: Test Suite
+import "../gcb_3842.zk"
+
+fn test_run():
+    res := chan_next_cursor_3842(3, 8)
+    if res != (4 + 2) % 8: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-chan-buffer-stage-3842!")
